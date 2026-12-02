@@ -4,6 +4,12 @@ All notable changes to **AP Skill Studio** will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-02
+
+### Fixed
+- **Strict Antigravity Plugin Compatibility (`agy plugin validate --strict .`):** Refactored all 9 skills exceeding Antigravity's `24,000`-byte body limit (`plan-ceo-review`, `review`, `plan-design-review`, `graphify`, `plan-devex-review`, `office-hours`, `plan-eng-review`, `last30days`, `qa`) plus 3 skills between `20,000` and `24,000` bytes (`marketing-psychology`, `design-taste-frontend`, `seo-audit`) into concise root `SKILL.md` files (`< 20,000` UTF-8 bytes) with lossless `references/*.md` files and explicit routing tables.
+- Fixed self-prefixed `./<skill-name>/...` relative paths inside GStack skills and `review` / `seo-audit` reference links.
+
 ## [1.0.0] - 2026-12-02
 
 ### Added

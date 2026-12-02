@@ -127,11 +127,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Sync-ApSkills.ps1 
 This repository ships a validated `plugin.json`, 3 custom subagents (`agents/`), `rules/AGENTS.md`, and 57 bundled `skills/`:
 
 ```powershell
-agy plugin validate .
+agy plugin validate --strict .
 agy plugin install .
 ```
 
-> **Standalone vs. Plugin Note:** `agy plugin validate .` passes with **0 errors**, while reporting 9 size warnings (`body > 24000 bytes`) on large upstream `SKILL.md` files (`graphify`, `last30days`, and the 7 `gstack` skills). Option A (`Sync-ApSkills.ps1`) avoids plugin body-size truncation and keeps `p1`–`p4` cleanly synced.
+> **Standalone vs. Plugin Note:** `agy plugin validate --strict .` passes with **0 errors and 0 warnings**—every root `SKILL.md` is kept under `20,000` bytes, with long upstream playbooks, laws, and catalogs organized into `references/` for on-demand progressive loading. Option A (`Sync-ApSkills.ps1`) remains recommended when synchronizing isolated `p1`–`p4` profiles via AP.
 
 ---
 

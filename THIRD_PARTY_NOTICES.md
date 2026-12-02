@@ -28,11 +28,11 @@ Full upstream license texts and `NOTICE` files are preserved under `notices/<rep
 
 Where upstream files were adapted for Google Antigravity CLI and Windows 10 compatibility:
 - **`obra/superpowers`**: Mapped `superpowers:*` cross-references to `/<skill>` slash commands, mapped `TodoWrite` to `update_steps`, and added Windows 10 notes for `.sh` helper scripts.
-- **`garrytan/gstack`**: Marked **Experimental on Antigravity CLI**; removed Claude Code `!` preamble shell hooks, telemetry scripts, `bin/mode-handoff-hook*`, `.tmpl` build sources, and `~/.claude/` path hardcodes; mapped `AskUserQuestion` to `ask_question`; noted `browse`/`bun` is not bundled.
-- **`ui-ux-pro-max`, `impeccable`, `design-taste-frontend`, `redesign-existing-projects`**: Added a **Project Precedence Guard** so project framework, brand tokens, and WCAG accessibility always take priority.
-- **`graphify`**: Added Windows 10 PowerShell check and prevented silent automatic `pip install` execution.
-- **`last30days`**: Removed browser-cookie login/hook scripts (`box_chrome_login.py`, `capture_brief_hook.py`, `setup-*.sh`, binary sample assets) and documented Windows Python 3.12 invocation + optional API keys.
-- **`coreyhaines31/marketingskills`**: Renamed `pricing` -> `mkt-pricing` to avoid slash-command collision with custom `/pricing`.
+- **`garrytan/gstack`**: Marked **Experimental on Antigravity CLI**; removed Claude Code `!` preamble shell hooks, telemetry scripts, `bin/mode-handoff-hook*`, `.tmpl` build sources, and `~/.claude/` path hardcodes; mapped `AskUserQuestion` to `ask_question`; noted `browse`/`bun` is not bundled; organized large inline preambles and step workflows into `references/host-preamble-and-context.md` and `references/detailed-workflow.md` to satisfy Antigravity's 24KB plugin loader limit.
+- **`ui-ux-pro-max`, `impeccable`, `design-taste-frontend`, `redesign-existing-projects`**: Added a **Project Precedence Guard** so project framework, brand tokens, and WCAG accessibility always take priority; moved `design-taste-frontend` Sections 8–9 into `references/creative-arsenal-and-motion.md`.
+- **`graphify`**: Added Windows 10 PowerShell check, prevented silent automatic `pip install` execution, and split inline Steps 1–9 into `references/pipeline-steps.md` and `references/subcommands-and-exports.md`.
+- **`last30days`**: Removed browser-cookie login/hook scripts (`box_chrome_login.py`, `capture_brief_hook.py`, `setup-*.sh`, binary sample assets), documented Windows Python 3.12 invocation + optional API keys, and moved the Output Contract / Laws 1–11 and Security & Permissions into `references/output-contract-and-laws.md` and `references/security-and-permissions.md`.
+- **`coreyhaines31/marketingskills`**: Renamed `pricing` -> `mkt-pricing` to avoid slash-command collision with custom `/pricing`; moved `marketing-psychology` full model catalog into `references/mental-models-catalog.md` and `seo-audit` detailed checklists into `references/technical-and-onpage-audit.md`.
 - **`social-media-skills/skills`**: Added a **Truthfulness Guard** prohibiting fabricated brand facts, testimonials, or engagement metrics.
 - **`heygen-com/hyperframes`**: Added notice that `npx hyperframes` CLI is not globally preinstalled.
 

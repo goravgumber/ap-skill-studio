@@ -4,7 +4,7 @@ Curated Antigravity CLI skill ecosystem for Windows 10/11 and AP (Antigravity Pr
 
 - **Bundled Skills:** `57` (12 custom + 45 permissive upstream)
 - **Profile Discovery Target:** `<profile_home>\.gemini\config\skills\<skill-name>\SKILL.md`
-- **Plugin Validation:** `agy plugin validate .` (`0` errors; see `docs/ARCHITECTURE.md` regarding 24KB body truncation warnings on 9 large upstream skills)
+- **Plugin Validation:** `agy plugin validate --strict .` (`0` errors, `0` warnings; every root `SKILL.md` is `< 20,000` bytes with progressive-disclosure `references/`)
 
 ## Task Orchestration Presets
 

@@ -13,11 +13,9 @@ AP Skill Studio separates **versioned skill authoring** from **local profile syn
 
 ## 2. Standalone Agent Skills vs. Bundled Plugin Distribution
 
-Running `agy plugin validate .` against the repository reports:
-- **0 errors** across `plugin.json`, `3` custom subagents (`agents/`), `1` rules file (`rules/AGENTS.md`), and `57` skills (`skills/`).
-- **9 warnings** on large upstream `SKILL.md` files (`graphify`, `last30days`, and the 7 `gstack` skills) whose markdown bodies exceed Antigravity's `24,000`-byte inline plugin-skill loader cap (`agy plugin validate . --strict` fails on these warnings).
+Running `agy plugin validate --strict .` against the repository passes with **0 errors and 0 warnings** across `plugin.json`, `3` custom subagents (`agents/`), `1` rules file (`rules/AGENTS.md`), and `57` skills (`skills/`). Every root `SKILL.md` is kept under `20,000` UTF-8 bytes, with detailed upstream procedures, laws, and catalogs placed in `references/` for on-demand loading via `read_file`.
 
 ### Practical Distinction
-- **Standalone Agent Skills (`Sync-ApSkills.ps1` -> `~/.gemini/config/skills/`):** Recommended default for all 57 skills. Avoids plugin loader truncation warnings, preserves per-profile independence across `p1`–`p4`, and reads local `sections/` and `references/` files smoothly.
-- **Bundled Plugin (`agy plugin install .`):** Supported (`0` loader errors) for teams wanting `plugin.json` + `agents/` + `rules/AGENTS.md` + `skills/` as a single toggleable bundle, noting that the 9 large upstream skills load their first `24,000` bytes on activation and rely on progressive reads of `sections/` / `references/` for deeper steps.
+- **Standalone Agent Skills (`Sync-ApSkills.ps1` -> `~/.gemini/config/skills/`):** Recommended for isolated `p1`–`p4` AP profiles, preserving per-profile independence and non-destructive user-skill separation.
+- **Bundled Plugin (`agy plugin install .`):** Passes strict validation (`0` errors, `0` warnings) for teams wanting `plugin.json` + `agents/` + `rules/AGENTS.md` + `skills/` installed as a single toggleable bundle.
 - **GStack Skills (`office-hours`, `plan-*-review`, `review`, `qa`):** Upstream `garrytan/gstack` marks Antigravity CLI (`agy`) as an **experimental host**. AP Skill Studio strips Claude-specific `!` preamble hooks and telemetry while preserving checklists and specialists.

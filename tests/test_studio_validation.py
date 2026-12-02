@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -115,3 +116,64 @@ def test_github_workflow_and_docs_present() -> None:
     assert "Test-ApSkills.ps1 -CanonicalOnly" in wf
     for doc in ["README.md", "CHANGELOG.md", "CONTRIBUTING.md", "THIRD_PARTY_NOTICES.md", "catalog/CATALOGUE.md", "catalog/EXTERNAL_SKILLS.md"]:
         assert (REPO_ROOT / doc).is_file(), f"Missing doc: {doc}"
+
+
+def test_every_root_skill_md_under_20000_utf8_bytes() -> None:
+    oversized = []
+    for d in sorted(SKILLS_DIR.iterdir()):
+        if not d.is_dir() or d.name.startswith("."):
+            continue
+        skill_md = d / "SKILL.md"
+        byte_len = len(skill_md.read_bytes())
+        if byte_len >= 20000:
+            oversized.append((d.name, byte_len))
+    assert oversized == [], f"Root SKILL.md exceeds 20,000 UTF-8 bytes: {oversized}"
+
+
+def test_refactored_references_links_resolve() -> None:
+    link_re = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
+    refactored = [
+        "plan-ceo-review",
+        "review",
+        "plan-design-review",
+        "graphify",
+        "plan-devex-review",
+        "office-hours",
+        "plan-eng-review",
+        "last30days",
+        "qa",
+        "marketing-psychology",
+        "design-taste-frontend",
+        "seo-audit",
+    ]
+    broken = []
+    for sk in refactored:
+        ref_dir = SKILLS_DIR / sk / "references"
+        assert ref_dir.is_dir(), f"Expected references/ directory in {sk}"
+        for md in ref_dir.glob("*.md"):
+            raw = md.read_text(encoding="utf-8", errors="replace")
+            no_code = re.sub(r"```.*?```", "", raw, flags=re.S)
+            no_code = re.sub(r"`[^`\n]+`", "", no_code)
+            for m in link_re.finditer(no_code):
+                t = m.group(1).strip().split("#")[0].split("?")[0]
+                if not t or t.startswith(("http://", "https://", "mailto:", "/", "<")):
+                    continue
+                if not (md.parent / t).resolve().exists():
+                    broken.append((sk, md.name, t))
+    assert broken == [], f"Broken relative reference links: {broken}"
+
+
+def test_agy_plugin_validate_strict_if_installed() -> None:
+    agy_bin = shutil.which("agy")
+    if not agy_bin:
+        return
+    proc = subprocess.run(
+        [agy_bin, "plugin", "validate", str(REPO_ROOT), "--strict", "--json"],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc.returncode == 0, f"agy plugin validate --strict failed:\n{proc.stdout}\n{proc.stderr}"
+    data = json.loads(proc.stdout)
+    assert data["findings"] == []
+    assert data["components"]["skills"] == 57

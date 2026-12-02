@@ -441,7 +441,7 @@
         "Optional: GStack browse/bun binary (NOT installed)"
       ],
       "external_api_keys": [],
-      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+      "modifications": "Removed Claude preamble hooks, telemetry, and ~/.claude paths; moved host preamble & step details into references/ for strict <20KB plugin loading."
     },
     {
       "name": "plan-ceo-review",
@@ -458,7 +458,7 @@
         "Optional: GStack browse/bun binary (NOT installed)"
       ],
       "external_api_keys": [],
-      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+      "modifications": "Removed Claude preamble hooks, telemetry, and ~/.claude paths; moved host preamble & step details into references/ for strict <20KB plugin loading."
     },
     {
       "name": "plan-eng-review",
@@ -475,7 +475,7 @@
         "Optional: GStack browse/bun binary (NOT installed)"
       ],
       "external_api_keys": [],
-      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+      "modifications": "Removed Claude preamble hooks, telemetry, and ~/.claude paths; moved host preamble & step details into references/ for strict <20KB plugin loading."
     },
     {
       "name": "plan-design-review",
@@ -492,7 +492,7 @@
         "Optional: GStack browse/bun binary (NOT installed)"
       ],
       "external_api_keys": [],
-      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+      "modifications": "Removed Claude preamble hooks, telemetry, and ~/.claude paths; moved host preamble & step details into references/ for strict <20KB plugin loading."
     },
     {
       "name": "plan-devex-review",
@@ -509,7 +509,7 @@
         "Optional: GStack browse/bun binary (NOT installed)"
       ],
       "external_api_keys": [],
-      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+      "modifications": "Removed Claude preamble hooks, telemetry, and ~/.claude paths; moved host preamble & step details into references/ for strict <20KB plugin loading."
     },
     {
       "name": "review",
@@ -526,7 +526,7 @@
         "Optional: GStack browse/bun binary (NOT installed)"
       ],
       "external_api_keys": [],
-      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+      "modifications": "Removed Claude preamble hooks, telemetry, and ~/.claude paths; moved host preamble & step details into references/ for strict <20KB plugin loading."
     },
     {
       "name": "qa",
@@ -543,7 +543,7 @@
         "Optional: GStack browse/bun binary (NOT installed)"
       ],
       "external_api_keys": [],
-      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+      "modifications": "Removed Claude preamble hooks, telemetry, and ~/.claude paths; moved host preamble & step details into references/ for strict <20KB plugin loading."
     },
     {
       "name": "ui-ux-pro-max",
@@ -592,7 +592,7 @@
       "os_compatibility": "Windows 10+",
       "dependencies": [],
       "external_api_keys": [],
-      "modifications": "Added Project Precedence Guard so framework, brand, and a11y override aesthetic bans."
+      "modifications": "Added Project Precedence Guard and moved Sections 8-9 into references/creative-arsenal-and-motion.md so SKILL.md stays under 20KB."
     },
     {
       "name": "redesign-existing-projects",
@@ -639,7 +639,7 @@
         "Python package `graphifyy` (NOT installed; optional `pip install graphifyy`)"
       ],
       "external_api_keys": [],
-      "modifications": "Added Windows PowerShell check and prevented silent auto-pip-install."
+      "modifications": "Added Windows PowerShell check, prevented silent pip install, and moved Steps 1-9 into references/pipeline-steps.md and references/subcommands-and-exports.md."
     },
     {
       "name": "last30days",
@@ -658,7 +658,7 @@
       "external_api_keys": [
         "Optional (unconfigured): OPENAI_API_KEY, XAI_API_KEY, SCRAPECREATORS_API_KEY, BRAVE_API_KEY, PERPLEXITY_API_KEY, APIFY_API_TOKEN, X_BEARER_TOKEN"
       ],
-      "modifications": "Removed box_chrome_login.py, capture_brief_hook.py, setup-*.sh, and sample binary assets; disabled browser-cookie scraping in guidance."
+      "modifications": "Removed browser-cookie/setup scripts, added Windows safety notice, and moved Output Contract/Laws and Security into references/."
     },
     {
       "name": "copywriting",
@@ -737,13 +737,13 @@
       "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
       "version": null,
       "license": "MIT",
-      "host_status": "native",
+      "host_status": "native-adapted",
       "os_compatibility": "Windows 10+",
       "dependencies": [],
       "external_api_keys": [
         "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
       ],
-      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+      "modifications": "Moved full mental models catalog into references/mental-models-catalog.md so SKILL.md stays under 20KB."
     },
     {
       "name": "competitor-profiling",
@@ -822,13 +822,13 @@
       "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
       "version": null,
       "license": "MIT",
-      "host_status": "native",
+      "host_status": "native-adapted",
       "os_compatibility": "Windows 10+",
       "dependencies": [],
       "external_api_keys": [
         "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
       ],
-      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+      "modifications": "Moved detailed technical/international/on-page checklists into references/technical-and-onpage-audit.md so SKILL.md stays under 20KB."
     },
     {
       "name": "brand-profile",
