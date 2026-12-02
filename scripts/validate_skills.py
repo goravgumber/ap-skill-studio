@@ -177,7 +177,10 @@ def probe_dependencies() -> dict[str, bool]:
 
 
 def main() -> int:
-    payload = json.loads(sys.stdin.read())
+    if len(sys.argv) >= 3 and sys.argv[1] == "--input":
+        payload = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8-sig"))
+    else:
+        payload = json.loads(sys.stdin.read())
     roots = payload.get("roots", [])
     builtin_names = set(n.lower() for n in payload.get("builtin_names", []))
 

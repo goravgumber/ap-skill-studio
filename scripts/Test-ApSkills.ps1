@@ -55,14 +55,21 @@ $inputObj = [ordered]@{
 } | ConvertTo-Json -Depth 4
 
 $validator = Join-Path $PSScriptRoot "validate_skills.py"
-$prevErrorAction = $ErrorActionPreference
-$ErrorActionPreference = "Continue"
+$tempInput = Join-Path ([System.IO.Path]::GetTempPath()) ("ap-skills-input-" + [guid]::NewGuid().ToString("N") + ".json")
 try {
-    $resultJson = $inputObj | & python $validator
-    $exitCode = $LASTEXITCODE
+    [System.IO.File]::WriteAllText($tempInput, $inputObj, (New-Object System.Text.UTF8Encoding($false)))
+    $prevErrorAction = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    try {
+        $resultJson = & python $validator --input $tempInput
+        $exitCode = $LASTEXITCODE
+    }
+    finally {
+        $ErrorActionPreference = $prevErrorAction
+    }
 }
 finally {
-    $ErrorActionPreference = $prevErrorAction
+    Remove-Item -Path $tempInput -Force -ErrorAction SilentlyContinue
 }
 
 $rawResult = ($resultJson -join "`n").Trim()
