@@ -55,21 +55,41 @@ $inputObj = [ordered]@{
 } | ConvertTo-Json -Depth 4
 
 $validator = Join-Path $PSScriptRoot "validate_skills.py"
-$resultJson = $inputObj | & python $validator
-$exitCode = $LASTEXITCODE
-$result = $resultJson | ConvertFrom-Json
+$prevErrorAction = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+try {
+    $resultJson = $inputObj | & python $validator
+    $exitCode = $LASTEXITCODE
+}
+finally {
+    $ErrorActionPreference = $prevErrorAction
+}
+
+$rawResult = ($resultJson -join "`n").Trim()
+if (-not $rawResult) {
+    Write-Error "Skill validator produced no JSON output (exit code: $exitCode)."
+    exit 1
+}
+
+try {
+    $result = $rawResult | ConvertFrom-Json
+}
+catch {
+    Write-Error "Failed to parse skill validator JSON output (exit code: $exitCode): $_`nRaw output:`n$rawResult"
+    exit 1
+}
 
 Write-Host "=== AP Skill Studio Validation Summary ===" -ForegroundColor Cyan
-$result.roots | Select-Object label, exists, skill_count, @{n="issues";e={$_.issues.Count}}, @{n="warnings";e={$_.warnings.Count}} | Format-Table -AutoSize
+@($result.roots) | Select-Object label, exists, skill_count, @{n="issues";e={@($_.issues).Count}}, @{n="warnings";e={@($_.warnings).Count}} | Format-Table -AutoSize
 
-foreach ($r in $result.roots) {
-    if ($r.issues.Count -gt 0) {
+foreach ($r in @($result.roots)) {
+    if (@($r.issues).Count -gt 0) {
         Write-Host "`n[$($r.label)] ISSUES:" -ForegroundColor Red
-        $r.issues | ForEach-Object { Write-Host "  - $_" -ForegroundColor Red }
+        @($r.issues) | ForEach-Object { Write-Host "  - $_" -ForegroundColor Red }
     }
-    if ($r.warnings.Count -gt 0) {
+    if (@($r.warnings).Count -gt 0) {
         Write-Host "`n[$($r.label)] WARNINGS:" -ForegroundColor Yellow
-        $r.warnings | ForEach-Object { Write-Host "  - $_" -ForegroundColor Yellow }
+        @($r.warnings) | ForEach-Object { Write-Host "  - $_" -ForegroundColor Yellow }
     }
 }
 
@@ -82,3 +102,4 @@ if ($exitCode -ne 0) {
     exit $exitCode
 }
 Write-Host "`nAll validated skill roots passed cleanly." -ForegroundColor Green
+exit 0
