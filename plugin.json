@@ -1,0 +1,21 @@
+{
+  "name": "ap-skill-studio",
+  "displayName": "AP Skill Studio",
+  "version": "1.0.0",
+  "description": "Curated Antigravity Agent Skills ecosystem for Windows 10 and AP (Antigravity Profiles): founder strategy, product management, engineering workflows, UI/UX design, research, marketing, and creative motion.",
+  "author": {
+    "name": "Gorav Gumber",
+    "url": "https://github.com/goravgumber"
+  },
+  "homepage": "https://github.com/goravgumber/ap-skill-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/goravgumber/ap-skill-studio.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run /ap-skills to explore installed skills and task presets",
+    "Run /founder-review to stress-test a startup or product bet",
+    "Run /prd to write a build-ready product specification"
+  ]
+}

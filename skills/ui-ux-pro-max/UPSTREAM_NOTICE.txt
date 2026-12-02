@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+Source Repo Key: ui-ux-pro-max-skill
+Commit SHA: 1edeab8d34078fe4d785c80889de447ed1c9fa86
+Version: unversioned
+License: MIT
+Attribution: Copyright (c) 2024 Next Level Builder
+AP Skill Studio Notes: Added Project Precedence Guard.

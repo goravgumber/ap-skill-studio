@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="AP Skill Studio logo">
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="#0F172A"/>
+  <rect x="10" y="10" width="108" height="108" rx="20" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.45"/>
+  <path d="M36 86 L54 38 L72 86 M42 70 H66" fill="none" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 86 V40 H94 C103 40 108 45 108 54 C108 63 103 68 94 68 H78" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="86" r="5" fill="#22C55E"/>
+</svg>

@@ -1,0 +1,1080 @@
+{
+  "schema_version": "1.0.0",
+  "studio_name": "AP Skill Studio",
+  "distribution_scope": "public-release",
+  "total_bundled_skills": 57,
+  "upstream_repositories": {
+    "superpowers": {
+      "url": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2025 Jesse Vincent",
+      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "date": "2026-11-03 14:17:07 -0800",
+      "version": "7.0.2"
+    },
+    "gstack": {
+      "url": "https://github.com/garrytan/gstack",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Garry Tan",
+      "sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "date": "2026-12-01 18:52:23 +0000",
+      "version": "1.106.2"
+    },
+    "ui-ux-pro-max-skill": {
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2024 Next Level Builder",
+      "sha": "1edeab8d34078fe4d785c80889de447ed1c9fa86",
+      "date": "2026-12-02 05:06:45 +0700",
+      "version": null
+    },
+    "impeccable": {
+      "url": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "copyright": "Paul Bakaus / Impeccable Contributors (Apache-2.0)",
+      "sha": "e07e9f2b3eab54707a90a5d9c6af9feabfbf44ad",
+      "date": "2026-12-01 21:59:59 +0100",
+      "version": "4.13.0"
+    },
+    "taste": {
+      "url": "https://github.com/tyfarrago-hub/taste",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Ty Farrago",
+      "sha": "acbb3e9c9051e096cb9e5e5cc1af88d56bc05459",
+      "date": "2026-07-05 13:15:01 -0400",
+      "version": null
+    },
+    "anthropics-skills": {
+      "url": "https://github.com/anthropics/skills",
+      "license": "Apache-2.0",
+      "copyright": "Anthropic (Apache-2.0 per skill LICENSE.txt)",
+      "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "date": "2026-11-16 09:22:47 -0500",
+      "version": null
+    },
+    "graphify": {
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "license": "Apache-2.0 / MIT",
+      "copyright": "Graphify Labs / Copyright (c) 2026 Safi Shamsi",
+      "sha": "d249de367088771edfe9acbc9613583899cafc89",
+      "date": "2026-11-30 16:49:57 +0000",
+      "version": "0.9.124"
+    },
+    "last30days-skill": {
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Matt Van Horn",
+      "sha": "d82c139d808e7bf707c77253cc3b90a040f3764a",
+      "date": "2026-12-01 08:57:13 -0800",
+      "version": "4.8.1"
+    },
+    "agent-browser": {
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "license": "Apache-2.0",
+      "copyright": "Vercel Labs (Apache-2.0)",
+      "sha": "9a5f8e8a88ad01f63ec775c30773e506bd85c23e",
+      "date": "2026-12-01 13:35:57 -0800",
+      "version": "0.45.0"
+    },
+    "marketingskills": {
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2025 Corey Haines",
+      "sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "date": "2026-12-01 09:56:48 -0800",
+      "version": null
+    },
+    "social-media-skills": {
+      "url": "https://github.com/social-media-skills/skills",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Frank Heijdenrijk",
+      "sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "date": "2026-10-15 16:55:19 +0200",
+      "version": null
+    },
+    "remotion-skills": {
+      "url": "https://github.com/remotion-dev/skills",
+      "license": "Remotion License (source-available / commercial above 3-person company)",
+      "copyright": "Remotion AG (see remotion-license/REFERENCE.md)",
+      "sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "date": "2026-11-30 16:04:41 +0100",
+      "version": "4.0.548"
+    },
+    "hyperframes": {
+      "url": "https://github.com/heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "copyright": "HeyGen (Apache-2.0)",
+      "sha": "e023664321483be50540828a5fe0ac72e32301c9",
+      "date": "2026-12-01 21:40:32 +0000",
+      "version": null
+    }
+  },
+  "skills": [
+    {
+      "name": "ap-skills",
+      "slash_command": "/ap-skills",
+      "category": "Catalogue",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Master AP Skill Studio catalogue, slash commands, dependencies, and 7 mode presets."
+    },
+    {
+      "name": "founder-review",
+      "slash_command": "/founder-review",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "YC/founder-lens critique, evidence levels, risk scorecard, and 7-day falsification test."
+    },
+    {
+      "name": "idea-validation",
+      "slash_command": "/idea-validation",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Problem severity, frequency, existing alternatives, WTP, and MVP validation ladder."
+    },
+    {
+      "name": "customer-discovery",
+      "slash_command": "/customer-discovery",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Non-leading Mom Test interviews, JTBD analysis, and interview evidence synthesis."
+    },
+    {
+      "name": "product-strategy",
+      "slash_command": "/product-strategy",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "ICP/anti-ICP, positioning, strategic trade-offs, wedge, and phased roadmap."
+    },
+    {
+      "name": "prd",
+      "slash_command": "/prd",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Build-ready PRD writer (covers prd-writer) with stories, Given/When/Then criteria, edge cases, NFRs."
+    },
+    {
+      "name": "pricing",
+      "slash_command": "/pricing",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Pricing & packaging architect (covers pricing-packaging) with value metrics, tiers, WTP tests."
+    },
+    {
+      "name": "gtm-launch",
+      "slash_command": "/gtm-launch",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Go-to-market strategy, first 10-100 customer channels, T-14..T+14 launch sequence."
+    },
+    {
+      "name": "product-metrics",
+      "slash_command": "/product-metrics",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "North Star metric, AARRR KPI tree, event taxonomy, and anti-vanity guardrails."
+    },
+    {
+      "name": "competitive-intelligence",
+      "slash_command": "/competitive-intelligence",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Evidence-backed competitor comparison, friction mining, and strategic white space."
+    },
+    {
+      "name": "investor-pitch",
+      "slash_command": "/investor-pitch",
+      "category": "Founder & Product",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Investor deck narrative, bottom-up market math, defensible assumptions, and Q&A prep."
+    },
+    {
+      "name": "humanize",
+      "slash_command": "/humanize",
+      "category": "Personal Brand & Writing",
+      "source_type": "custom",
+      "repository": "local/ap-skill-studio",
+      "commit_sha": "local",
+      "version": "1.0.0",
+      "license": "MIT (AP Skill Studio)",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Original skill authored for AP Skill Studio.",
+      "description": "Natural voice clarity editor (strips AI tells; never fabricates or optimizes for AI-detector evasion)."
+    },
+    {
+      "name": "brainstorming",
+      "slash_command": "/brainstorming",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [
+        "Node.js (optional visual companion)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "writing-plans",
+      "slash_command": "/writing-plans",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "test-driven-development",
+      "slash_command": "/test-driven-development",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "systematic-debugging",
+      "slash_command": "/systematic-debugging",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "verification-before-completion",
+      "slash_command": "/verification-before-completion",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "requesting-code-review",
+      "slash_command": "/requesting-code-review",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "using-git-worktrees",
+      "slash_command": "/using-git-worktrees",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [
+        "Git (worktrees)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "slash_command": "/dispatching-parallel-agents",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/obra/superpowers",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "version": "7.0.2",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (bash helper scripts require Git Bash)",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Mapped superpowers:* to /slash-commands and TodoWrite/Claude mentions to Antigravity tools."
+    },
+    {
+      "name": "office-hours",
+      "slash_command": "/office-hours",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "version": "1.106.2",
+      "license": "MIT",
+      "host_status": "experimental",
+      "os_compatibility": "Windows 10+ (browse/bun binary not installed)",
+      "dependencies": [
+        "Optional: GStack browse/bun binary (NOT installed)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+    },
+    {
+      "name": "plan-ceo-review",
+      "slash_command": "/plan-ceo-review",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "version": "1.106.2",
+      "license": "MIT",
+      "host_status": "experimental",
+      "os_compatibility": "Windows 10+ (browse/bun binary not installed)",
+      "dependencies": [
+        "Optional: GStack browse/bun binary (NOT installed)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+    },
+    {
+      "name": "plan-eng-review",
+      "slash_command": "/plan-eng-review",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "version": "1.106.2",
+      "license": "MIT",
+      "host_status": "experimental",
+      "os_compatibility": "Windows 10+ (browse/bun binary not installed)",
+      "dependencies": [
+        "Optional: GStack browse/bun binary (NOT installed)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+    },
+    {
+      "name": "plan-design-review",
+      "slash_command": "/plan-design-review",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "version": "1.106.2",
+      "license": "MIT",
+      "host_status": "experimental",
+      "os_compatibility": "Windows 10+ (browse/bun binary not installed)",
+      "dependencies": [
+        "Optional: GStack browse/bun binary (NOT installed)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+    },
+    {
+      "name": "plan-devex-review",
+      "slash_command": "/plan-devex-review",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "version": "1.106.2",
+      "license": "MIT",
+      "host_status": "experimental",
+      "os_compatibility": "Windows 10+ (browse/bun binary not installed)",
+      "dependencies": [
+        "Optional: GStack browse/bun binary (NOT installed)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+    },
+    {
+      "name": "review",
+      "slash_command": "/review",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "version": "1.106.2",
+      "license": "MIT",
+      "host_status": "experimental",
+      "os_compatibility": "Windows 10+ (browse/bun binary not installed)",
+      "dependencies": [
+        "Optional: GStack browse/bun binary (NOT installed)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+    },
+    {
+      "name": "qa",
+      "slash_command": "/qa",
+      "category": "Engineering",
+      "source_type": "community",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "version": "1.106.2",
+      "license": "MIT",
+      "host_status": "experimental",
+      "os_compatibility": "Windows 10+ (browse/bun binary not installed)",
+      "dependencies": [
+        "Optional: GStack browse/bun binary (NOT installed)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Removed Claude !`...` preamble hooks, telemetry, and ~/.claude paths; preserved checklists/specialists."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "slash_command": "/ui-ux-pro-max",
+      "category": "Design",
+      "source_type": "community",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "commit_sha": "1edeab8d34078fe4d785c80889de447ed1c9fa86",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (Python 3 stdlib)",
+      "dependencies": [
+        "Python 3 (installed; stdlib only)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Added Project Precedence Guard; includes 20 GSAP presets in data/motion.csv."
+    },
+    {
+      "name": "impeccable",
+      "slash_command": "/impeccable",
+      "category": "Design",
+      "source_type": "community",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "commit_sha": "e07e9f2b3eab54707a90a5d9c6af9feabfbf44ad",
+      "version": "4.13.0",
+      "license": "Apache-2.0",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [
+        "Optional: impeccable engine binary (not pre-downloaded; graceful fallback enabled)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Used .gemini build and added Project Precedence Guard."
+    },
+    {
+      "name": "design-taste-frontend",
+      "slash_command": "/design-taste-frontend",
+      "category": "Design",
+      "source_type": "community",
+      "repository": "https://github.com/tyfarrago-hub/taste",
+      "commit_sha": "acbb3e9c9051e096cb9e5e5cc1af88d56bc05459",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Project Precedence Guard so framework, brand, and a11y override aesthetic bans."
+    },
+    {
+      "name": "redesign-existing-projects",
+      "slash_command": "/redesign-existing-projects",
+      "category": "Design",
+      "source_type": "community",
+      "repository": "https://github.com/tyfarrago-hub/taste",
+      "commit_sha": "acbb3e9c9051e096cb9e5e5cc1af88d56bc05459",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Project Precedence Guard so framework, brand, and a11y override aesthetic bans."
+    },
+    {
+      "name": "doc-coauthoring",
+      "slash_command": "/doc-coauthoring",
+      "category": "Research",
+      "source_type": "community",
+      "repository": "https://github.com/anthropics/skills",
+      "commit_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "version": null,
+      "license": "Apache-2.0",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "graphify",
+      "slash_command": "/graphify",
+      "category": "Research",
+      "source_type": "community",
+      "repository": "https://github.com/Graphify-Labs/graphify",
+      "commit_sha": "d249de367088771edfe9acbc9613583899cafc89",
+      "version": "0.9.124",
+      "license": "Apache-2.0 / MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [
+        "Python package `graphifyy` (NOT installed; optional `pip install graphifyy`)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Added Windows PowerShell check and prevented silent auto-pip-install."
+    },
+    {
+      "name": "last30days",
+      "slash_command": "/last30days",
+      "category": "Research",
+      "source_type": "community",
+      "repository": "https://github.com/mvanhorn/last30days-skill",
+      "commit_sha": "d82c139d808e7bf707c77253cc3b90a040f3764a",
+      "version": "4.8.1",
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+ (Python 3.12+ installed)",
+      "dependencies": [
+        "Python 3.12+ (installed)"
+      ],
+      "external_api_keys": [
+        "Optional (unconfigured): OPENAI_API_KEY, XAI_API_KEY, SCRAPECREATORS_API_KEY, BRAVE_API_KEY, PERPLEXITY_API_KEY, APIFY_API_TOKEN, X_BEARER_TOKEN"
+      ],
+      "modifications": "Removed box_chrome_login.py, capture_brief_hook.py, setup-*.sh, and sample binary assets; disabled browser-cookie scraping in guidance."
+    },
+    {
+      "name": "copywriting",
+      "slash_command": "/copywriting",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "copy-editing",
+      "slash_command": "/copy-editing",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "customer-research",
+      "slash_command": "/customer-research",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "content-strategy",
+      "slash_command": "/content-strategy",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "marketing-psychology",
+      "slash_command": "/marketing-psychology",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "competitor-profiling",
+      "slash_command": "/competitor-profiling",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "mkt-pricing",
+      "slash_command": "/mkt-pricing",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "Prefixed pricing -> mkt-pricing to avoid collision with /pricing."
+    },
+    {
+      "name": "launch",
+      "slash_command": "/launch",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "cro",
+      "slash_command": "/cro",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "seo-audit",
+      "slash_command": "/seo-audit",
+      "category": "Marketing & Growth",
+      "source_type": "community",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "commit_sha": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [
+        "Optional third-party tools referenced in docs (Ahrefs/GA4 etc.; not required)"
+      ],
+      "modifications": "None (added UPSTREAM_NOTICE.txt)."
+    },
+    {
+      "name": "brand-profile",
+      "slash_command": "/brand-profile",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "voice-builder",
+      "slash_command": "/voice-builder",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "social-strategy",
+      "slash_command": "/social-strategy",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "content-calendar",
+      "slash_command": "/content-calendar",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "linkedin-post-writer",
+      "slash_command": "/linkedin-post-writer",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "reels-script",
+      "slash_command": "/reels-script",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "carousel-writer",
+      "slash_command": "/carousel-writer",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "analytics-and-reporting",
+      "slash_command": "/analytics-and-reporting",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "hook-writer",
+      "slash_command": "/hook-writer",
+      "category": "Personal Brand & Social",
+      "source_type": "community",
+      "repository": "https://github.com/social-media-skills/skills",
+      "commit_sha": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "version": null,
+      "license": "MIT",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [],
+      "external_api_keys": [],
+      "modifications": "Added Truthfulness Guard to prevent inventing brand details or engagement metrics."
+    },
+    {
+      "name": "hyperframes",
+      "slash_command": "/hyperframes",
+      "category": "Creative & Video",
+      "source_type": "community",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "commit_sha": "e023664321483be50540828a5fe0ac72e32301c9",
+      "version": null,
+      "license": "Apache-2.0",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [
+        "Optional per-project: HyperFrames CLI / Chromium / GSAP (NOT installed globally)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Added optional runtime dependency notice."
+    },
+    {
+      "name": "hyperframes-cli",
+      "slash_command": "/hyperframes-cli",
+      "category": "Creative & Video",
+      "source_type": "community",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "commit_sha": "e023664321483be50540828a5fe0ac72e32301c9",
+      "version": null,
+      "license": "Apache-2.0",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [
+        "Optional per-project: HyperFrames CLI / Chromium / GSAP (NOT installed globally)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Added optional runtime dependency notice."
+    },
+    {
+      "name": "motion-doctrine",
+      "slash_command": "/motion-doctrine",
+      "category": "Creative & Video",
+      "source_type": "community",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "commit_sha": "e023664321483be50540828a5fe0ac72e32301c9",
+      "version": null,
+      "license": "Apache-2.0",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [
+        "Optional per-project: HyperFrames CLI / Chromium / GSAP (NOT installed globally)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Added optional runtime dependency notice."
+    },
+    {
+      "name": "cut-the-curve",
+      "slash_command": "/cut-the-curve",
+      "category": "Creative & Video",
+      "source_type": "community",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "commit_sha": "e023664321483be50540828a5fe0ac72e32301c9",
+      "version": null,
+      "license": "Apache-2.0",
+      "host_status": "native-adapted",
+      "os_compatibility": "Windows 10+",
+      "dependencies": [
+        "Optional per-project: HyperFrames CLI / Chromium / GSAP (NOT installed globally)"
+      ],
+      "external_api_keys": [],
+      "modifications": "Added optional runtime dependency notice."
+    }
+  ],
+  "external_or_skipped": [
+    {
+      "name": "remotion-best-practices",
+      "repository": "https://github.com/remotion-dev/skills",
+      "commit_sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "license": "Remotion License (source-available / commercial above 3-person company; package marked private: true)",
+      "reason": "Not redistributed in this public repository to respect Remotion AG's licensing and redistribution terms. Users eligible under Remotion's Free or Company License may install directly via `npx skills add remotion-dev/skills`."
+    },
+    {
+      "name": "agent-browser",
+      "repository": "https://github.com/vercel-labs/agent-browser",
+      "commit_sha": "9a5f8e8a88ad01f63ec775c30773e506bd85c23e",
+      "license": "Apache-2.0",
+      "reason": "CLI tool requiring global executable + Chromium browser binary download; withheld pending explicit dependency approval."
+    },
+    {
+      "name": "taste (32 overlapping skills)",
+      "repository": "https://github.com/tyfarrago-hub/taste",
+      "commit_sha": "acbb3e9c9051e096cb9e5e5cc1af88d56bc05459",
+      "license": "MIT",
+      "reason": "Duplicated impeccable and ui-ux-pro-max commands/workflows; only design-taste-frontend and redesign-existing-projects were selected."
+    },
+    {
+      "name": "anthropics/skills (docx, pdf, pptx, xlsx, webapp-testing, claude-api, etc.)",
+      "repository": "https://github.com/anthropics/skills",
+      "commit_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "license": "Apache-2.0",
+      "reason": "Assumed Linux container runtimes (LibreOffice soffice, pdftoppm, tesseract, preinstalled npm packages) or Claude-specific APIs."
+    },
+    {
+      "name": "gstack (non-requested 64 skills)",
+      "repository": "https://github.com/garrytan/gstack",
+      "commit_sha": "245281c0a80612b6963aae0256df2457ff2c410a",
+      "license": "MIT",
+      "reason": "Excluded iOS-specific, Conductor-specific, gbrain, and browser-binary-dependent skills to prevent bloat."
+    },
+    {
+      "name": "marketingskills (43 remaining) & social-media-skills (97 remaining)",
+      "repository": "coreyhaines31/marketingskills & social-media-skills/skills",
+      "license": "MIT",
+      "reason": "Curated to high-signal core marketing & personal-brand workflows; excluded niche tool/platform-specific bloat."
+    }
+  ]
+}

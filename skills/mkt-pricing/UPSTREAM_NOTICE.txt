@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/coreyhaines31/marketingskills
+Source Repo Key: marketingskills
+Commit SHA: 68882ca594fc09dccb6385118df4b06ded66a26e
+Version: unversioned
+License: MIT
+Attribution: Copyright (c) 2025 Corey Haines
+AP Skill Studio Notes: Renamed pricing -> mkt-pricing to avoid collision with custom /pricing.

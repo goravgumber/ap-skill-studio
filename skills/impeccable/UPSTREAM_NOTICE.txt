@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/pbakaus/impeccable
+Source Repo Key: impeccable
+Commit SHA: e07e9f2b3eab54707a90a5d9c6af9feabfbf44ad
+Version: 4.13.0
+License: Apache-2.0
+Attribution: Paul Bakaus / Impeccable Contributors (Apache-2.0)
+AP Skill Studio Notes: Imported official .gemini/skills/impeccable build with Project Precedence Guard.

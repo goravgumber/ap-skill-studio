@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/mvanhorn/last30days-skill
+Source Repo Key: last30days-skill
+Commit SHA: d82c139d808e7bf707c77253cc3b90a040f3764a
+Version: 4.8.1
+License: MIT
+Attribution: Copyright (c) 2026 Matt Van Horn
+AP Skill Studio Notes: Removed browser-login/keychain/bash setup scripts and added Windows & credential safety notice.

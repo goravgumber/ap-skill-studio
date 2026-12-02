@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/Graphify-Labs/graphify
+Source Repo Key: graphify
+Commit SHA: d249de367088771edfe9acbc9613583899cafc89
+Version: 0.9.124
+License: Apache-2.0 / MIT
+Attribution: Graphify Labs / Copyright (c) 2026 Safi Shamsi
+AP Skill Studio Notes: Added Windows/dependency check notice (graphifyy package not preinstalled).

@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/heygen-com/hyperframes
+Source Repo Key: hyperframes
+Commit SHA: e023664321483be50540828a5fe0ac72e32301c9
+Version: unversioned
+License: Apache-2.0
+Attribution: HeyGen (Apache-2.0)
+AP Skill Studio Notes: Added optional CLI dependency notice.

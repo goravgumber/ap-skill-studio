@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/garrytan/gstack
+Source Repo Key: gstack
+Commit SHA: 245281c0a80612b6963aae0256df2457ff2c410a
+Version: 1.106.2
+License: MIT
+Attribution: Copyright (c) 2026 Garry Tan
+AP Skill Studio Notes: Experimental on Antigravity CLI; stripped Claude hooks, telemetry, and ~/.claude hardcodes.

@@ -1,0 +1,23 @@
+# Python & pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# AP Skill Studio runtime state, caches, backups & private profile data
+backups/
+cache/
+tmp/
+*.zip
+*.log
+.ap-skill-studio-state.json
+.env
+.env.*
+profiles/

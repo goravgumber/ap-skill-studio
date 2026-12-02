@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/tyfarrago-hub/taste
+Source Repo Key: taste
+Commit SHA: acbb3e9c9051e096cb9e5e5cc1af88d56bc05459
+Version: unversioned
+License: MIT
+Attribution: Copyright (c) 2026 Ty Farrago
+AP Skill Studio Notes: Selected non-duplicative skill with Project Precedence Guard.

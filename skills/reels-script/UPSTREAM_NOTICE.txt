@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/social-media-skills/skills
+Source Repo Key: social-media-skills
+Commit SHA: f28cef2b7067ec64e79c9d85421c022c06659e03
+Version: unversioned
+License: MIT
+Attribution: Copyright (c) 2026 Frank Heijdenrijk
+AP Skill Studio Notes: Added Truthfulness Guard (never invent brand info, metrics, or achievements).

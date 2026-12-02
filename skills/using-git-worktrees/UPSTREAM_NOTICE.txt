@@ -1,0 +1,7 @@
+Upstream Repository: https://github.com/obra/superpowers
+Source Repo Key: superpowers
+Commit SHA: 22f0b463e7a5e579904dd6211a520321035526f7
+Version: 7.0.2
+License: MIT
+Attribution: Copyright (c) 2025 Jesse Vincent
+AP Skill Studio Notes: Adapted superpowers:* cross-references to Antigravity slash commands and added Windows notes.
